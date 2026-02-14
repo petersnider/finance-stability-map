@@ -1,0 +1,1 @@
+"""Finance Stability Map package."""
